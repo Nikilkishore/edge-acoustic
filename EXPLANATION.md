@@ -1,6 +1,6 @@
-# Edge Acoustic AI — Architectural & Design Decisions Explained
+# Edge Acoustic Sensing — Architectural & Design Decisions Explained
 
-This document explains the reasoning behind every major technical choice in the **Edge Acoustic AI** project—linking the academic literature from Review-II, the hardware constraints of the ESP32, and practical deployment requirements.
+This document explains the reasoning behind every major technical choice in the **Edge Acoustic Sensing** project—linking the academic literature from Review-II, the hardware constraints of the ESP32, and practical deployment requirements.
 
 ---
 

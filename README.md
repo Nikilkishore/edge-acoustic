@@ -1,6 +1,6 @@
-# Edge Acoustic AI — Agricultural Pest Identification
+# Edge Acoustic Sensing — Agricultural Pest Identification
 
-An end-to-end **TinyML / Edge AI** system that captures insect acoustic signatures, converts them into compact `40 × 32` Log-Mel Spectrograms, and classifies them locally on an **ESP32** microcontroller (or on a laptop) using an **INT8-quantized Depthwise-Separable 2D CNN** (`14.90 KB`).
+An end-to-end **TinyML / Edge Sensing** system that captures insect acoustic signatures, converts them into compact `40 × 32` Log-Mel Spectrograms, and classifies them locally on an **ESP32** microcontroller (or on a laptop) using an **INT8-quantized Depthwise-Separable 2D CNN** (`14.90 KB`).
 
 ---
 
@@ -20,8 +20,8 @@ acoustic_ai/
 │   ├── pest_model_int8.tflite        # Pre-trained INT8 TFLite model (14.90 KB)
 │   ├── pest_cnn.keras                # Keras Float32 model
 │   └── class_names.json              # Class label mapping
-├── firmware/esp32_acoustic_ai/
-│   ├── esp32_acoustic_ai.ino         # ESP32 TFLite Micro firmware (Wokwi & INMP441 I2S)
+├── firmware/esp32_acoustic_sensing/
+│   ├── esp32_acoustic_sensing.ino         # ESP32 TFLite Micro firmware (Wokwi & INMP441 I2S)
 │   ├── model.h                       # C-array of pest_model_int8.tflite
 │   ├── test_vectors.h                # Real quantized test frames for Wokwi
 │   ├── diagram.json                  # Wokwi circuit wiring
@@ -55,7 +55,7 @@ python src/inference/laptop_predict.py path\to\insect_sound.wav
 ```
 
 ### 2. Run on ESP32 / Wokwi
-Open `firmware/esp32_acoustic_ai/` in **Wokwi** or **PlatformIO**:
+Open `firmware/esp32_acoustic_sensing/` in **Wokwi** or **PlatformIO**:
 - `#define USE_I2S_MIC 0`: Runs Wokwi simulation using `test_vectors.h`.
 - `#define USE_I2S_MIC 1`: Captures live audio from an **INMP441** I2S MEMS microphone and triggers GPIO 2 LED on pest/unknown-insect detection.
 

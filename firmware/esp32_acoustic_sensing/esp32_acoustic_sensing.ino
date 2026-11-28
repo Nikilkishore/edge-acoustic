@@ -1,5 +1,5 @@
 /*
- * Edge Acoustic AI — ESP32 Inference Firmware (Clip-Level Aggregated Prediction)
+ * Edge Acoustic Sensing — ESP32 Inference Firmware (Clip-Level Aggregated Prediction)
  *
  * Toggle mode:
  *   #define USE_I2S_MIC 0  -> Wokwi simulation using exported real test_vectors.h
@@ -89,9 +89,9 @@ void setup() {
   };
   i2s_driver_install(I2S_PORT, &i2s_config, 0, NULL);
   i2s_set_pin(I2S_PORT, &pin_config);
-  Serial.println("Edge Acoustic AI Ready [INMP441 I2S Clip-Level Mode]");
+  Serial.println("Edge Acoustic Sensing Ready [INMP441 I2S Clip-Level Mode]");
 #else
-  Serial.println("Edge Acoustic AI Ready [Wokwi Clip-Level Mode]");
+  Serial.println("Edge Acoustic Sensing Ready [Wokwi Clip-Level Mode]");
 #endif
 }
 

@@ -31,7 +31,7 @@ def save_confusion_matrix(y_true: np.ndarray, y_pred: np.ndarray, class_names: L
     )
     ax.set_xlabel("Predicted Label")
     ax.set_ylabel("True Label")
-    ax.set_title("Edge Acoustic AI — Test Confusion Matrix")
+    ax.set_title("Edge Acoustic Sensing — Test Confusion Matrix")
     plt.tight_layout()
     plt.savefig(out_path, dpi=150)
     plt.close(fig)

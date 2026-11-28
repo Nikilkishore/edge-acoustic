@@ -1,6 +1,6 @@
 # Windows Setup & Usage Instructions
 
-Follow these steps to download the pre-trained **Edge Acoustic AI** INT8 model and run pest sound classification on **Windows**.
+Follow these steps to download the pre-trained **Edge Acoustic Sensing** INT8 model and run pest sound classification on **Windows**.
 
 ---
 

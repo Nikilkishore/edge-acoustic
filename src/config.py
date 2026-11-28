@@ -1,4 +1,4 @@
-"""Central configuration for Edge Acoustic AI pipeline."""
+"""Central configuration for Edge Acoustic Sensing pipeline."""
 
 from pathlib import Path
 
@@ -9,7 +9,7 @@ RAW_DATA_DIR = DATA_DIR / "raw"
 PROCESSED_DATA_DIR = DATA_DIR / "processed"
 MODELS_DIR = ROOT_DIR / "models"
 RESULTS_DIR = ROOT_DIR / "results"
-FIRMWARE_DIR = ROOT_DIR / "firmware" / "esp32_acoustic_ai"
+FIRMWARE_DIR = ROOT_DIR / "firmware" / "esp32_acoustic_sensing"
 
 # Audio & Spectrogram Parameters (aligned with ESP32 INMP441 I2S)
 SAMPLE_RATE = 16000

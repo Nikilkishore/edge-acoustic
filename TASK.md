@@ -1,12 +1,12 @@
-# Edge Acoustic AI — Master Task List (Review-II → Review-III)
+# Edge Acoustic Sensing — Master Task List (Review-II → Review-III)
 
-> **Project**: AI-Enabled Acoustic Sensing for Agricultural Pest Identification  
+> **Project**: ML-Enabled Acoustic Sensing for Agricultural Pest Identification  
 > **Current Status**: 20% Complete (Review-II Baseline) → **Target**: 100% Complete (Review-III)
 
 ---
 
 ## Phase 0: Environment & Documentation Setup
-- [x] Review existing project guide (`Edge Acoustic AI - Complete Project Guide.pdf`) and Review-II presentation (`Edge_Acoustic_AI_Review-II_SMEC_v2-1.pptx`)
+- [x] Review existing project guide (`Edge Acoustic Sensing - Complete Project Guide.pdf`) and Review-II presentation (`Edge_Acoustic_AI_Review-II_SMEC_v2-1.pptx`)
 - [x] Audit local Python environment and identify PDF prototype bugs (`input->bytes` overflow, 30 KB arena OOM, OCR typos)
 - [x] Create `TASK.md` and `EXPLANATION.md` in the project repository
 - [x] Set up Python 3.11 virtual environment (`~/.venvs/acoustic_ai` in WSL Ubuntu) with `tensorflow-cpu`, `librosa`, `scikit-learn`, `soundfile`, `matplotlib`, `pytest`
@@ -42,7 +42,7 @@
 - [x] Export C header `model.h` (`alignas(8) const unsigned char pest_cnn_model[]`)
 
 ## M6: Integrate Sensor, Edge Hardware & Mechanical Enclosure
-- [x] Implement `esp32_acoustic_ai.ino` with fixed tensor indexing, INT8 quantization/dequantization, and `kTensorArenaSize`
+- [x] Implement `esp32_acoustic_sensing.ino` with fixed tensor indexing, INT8 quantization/dequantization, and `kTensorArenaSize`
 - [ ] Validate in **Wokwi** simulation (`diagram.json` + injected real test spectrogram headers)
 - [ ] Wire physical **INMP441 I2S MEMS** microphone to ESP32 and verify live audio capture
 - [ ] Design & fabricate acoustic-friendly mechanical enclosure (mesh wind-screen + vibration-damped mount)

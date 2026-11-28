@@ -1,4 +1,4 @@
-"""Unit tests for Edge Acoustic AI preprocessing, splitting, model, and INT8 export."""
+"""Unit tests for Edge Acoustic Sensing preprocessing, splitting, model, and INT8 export."""
 
 from pathlib import Path
 import numpy as np

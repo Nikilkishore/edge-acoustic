@@ -1,4 +1,4 @@
-"""Training script for Edge Acoustic AI CNN."""
+"""Training script for Edge Acoustic Sensing CNN."""
 
 import argparse
 import json
@@ -152,7 +152,7 @@ def train_pipeline(
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Train Edge Acoustic AI CNN")
+    parser = argparse.ArgumentParser(description="Train Edge Acoustic Sensing CNN")
     parser.add_argument("--epochs", type=int, default=EPOCHS)
     parser.add_argument("--batch-size", type=int, default=BATCH_SIZE)
     parser.add_argument("--augment-factor", type=int, default=1)
