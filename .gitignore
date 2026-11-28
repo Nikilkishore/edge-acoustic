@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Datasets (download via Zenodo 7072196)
+data/
+
+# PlatformIO / IDE
+.pio/
+.vscode/
+*.DS_Store
